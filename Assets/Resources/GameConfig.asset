@@ -1,0 +1,247 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 298088c607604ff39531ad4000a3be97, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier:
+  targetMinimumVictoryTurn: 25
+  targetAverageVictoryTurn: 35
+  softMaximumTurn: 45
+  startingResources:
+  - Faction: 0
+    LifeSupplies: 120
+    NuclearFuel: 100
+    BioSamples: 80
+    IndustrialMaterials: 150
+    RareMaterials: 50
+  - Faction: 1
+    LifeSupplies: 70
+    NuclearFuel: 80
+    BioSamples: 50
+    IndustrialMaterials: 75
+    RareMaterials: 65
+  - Faction: 2
+    LifeSupplies: 50
+    NuclearFuel: 90
+    BioSamples: 55
+    IndustrialMaterials: 85
+    RareMaterials: 120
+  startingTechnology:
+  - Faction: 0
+    Infrastructure: 2
+    DeepSpace: 1
+    Mining: 1
+    Trade: 1
+  - Faction: 1
+    Infrastructure: 1
+    DeepSpace: 1
+    Mining: 1
+    Trade: 2
+  - Faction: 2
+    Infrastructure: 1
+    DeepSpace: 2
+    Mining: 2
+    Trade: 1
+  productionProfiles:
+  - Faction: 0
+    LifeSuppliesPerTurn: 12
+    NuclearFuelPerTurn: 7
+    BioSamplesPerTurn: 2
+    IndustrialMaterialsPerTurn: 14
+    RareMaterialsPerTurn: 3
+  - Faction: 1
+    LifeSuppliesPerTurn: 7
+    NuclearFuelPerTurn: 6
+    BioSamplesPerTurn: 2
+    IndustrialMaterialsPerTurn: 7
+    RareMaterialsPerTurn: 4
+  - Faction: 2
+    LifeSuppliesPerTurn: 5
+    NuclearFuelPerTurn: 7
+    BioSamplesPerTurn: 2
+    IndustrialMaterialsPerTurn: 8
+    RareMaterialsPerTurn: 10
+  techUpgradeCosts:
+  - Branch: 0
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 120
+    - Resource: 0
+      Amount: 50
+  - Branch: 0
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 300
+    - Resource: 0
+      Amount: 150
+  - Branch: 1
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 150
+    - Resource: 1
+      Amount: 80
+    - Resource: 4
+      Amount: 30
+  - Branch: 1
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 400
+    - Resource: 1
+      Amount: 200
+    - Resource: 4
+      Amount: 150
+  - Branch: 2
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 120
+    - Resource: 4
+      Amount: 30
+  - Branch: 2
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 300
+    - Resource: 4
+      Amount: 100
+  - Branch: 3
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 150
+    - Resource: 1
+      Amount: 50
+  - Branch: 3
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 350
+    - Resource: 4
+      Amount: 100
+  buildingCosts:
+  - BuildingId: EARTH_INDUSTRIAL_COMPLEX
+    TargetLevel: 1
+    Costs:
+    - Resource: 3
+      Amount: 70
+    - Resource: 0
+      Amount: 20
+  - BuildingId: EARTH_INDUSTRIAL_COMPLEX
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 130
+    - Resource: 0
+      Amount: 40
+  - BuildingId: EARTH_INDUSTRIAL_COMPLEX
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 260
+    - Resource: 0
+      Amount: 80
+  - BuildingId: MOON_TRADE_PORT
+    TargetLevel: 1
+    Costs:
+    - Resource: 3
+      Amount: 60
+    - Resource: 1
+      Amount: 20
+  - BuildingId: MOON_TRADE_PORT
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 120
+    - Resource: 1
+      Amount: 40
+  - BuildingId: MOON_TRADE_PORT
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 240
+    - Resource: 1
+      Amount: 80
+  - BuildingId: MARS_MINING_BASE
+    TargetLevel: 1
+    Costs:
+    - Resource: 3
+      Amount: 65
+    - Resource: 0
+      Amount: 15
+  - BuildingId: MARS_MINING_BASE
+    TargetLevel: 2
+    Costs:
+    - Resource: 3
+      Amount: 125
+    - Resource: 0
+      Amount: 30
+  - BuildingId: MARS_MINING_BASE
+    TargetLevel: 3
+    Costs:
+    - Resource: 3
+      Amount: 250
+    - Resource: 0
+      Amount: 60
+  rocketCosts:
+  - Tier: 1
+    Costs:
+    - Resource: 3
+      Amount: 50
+    - Resource: 1
+      Amount: 20
+  - Tier: 2
+    Costs:
+    - Resource: 3
+      Amount: 150
+    - Resource: 1
+      Amount: 80
+    - Resource: 4
+      Amount: 20
+  - Tier: 3
+    Costs:
+    - Resource: 3
+      Amount: 500
+    - Resource: 1
+      Amount: 300
+    - Resource: 4
+      Amount: 200
+  earthMoonTravelTurns: 1
+  moonMarsTravelTurns: 4
+  europaTravelTurns: 12
+  titanTravelTurns: 20
+  beginnerTitanSuccessRate: 0.9
+  realisticTitanSuccessRate: 0.8
+  alienTitanSuccessRate: 0.65
+  beginner:
+    Difficulty: 0
+    PlayerProductionMultiplier: 1.2
+    AIProductionMultiplier: 0.8
+    TechCostMultiplier: 0.8
+    BuildingCostMultiplier: 0.8
+    NegativeEventMultiplier: 0.6
+  realistic:
+    Difficulty: 1
+    PlayerProductionMultiplier: 1
+    AIProductionMultiplier: 1
+    TechCostMultiplier: 1
+    BuildingCostMultiplier: 1
+    NegativeEventMultiplier: 1
+  alien:
+    Difficulty: 2
+    PlayerProductionMultiplier: 0.9
+    AIProductionMultiplier: 1.2
+    TechCostMultiplier: 1.1
+    BuildingCostMultiplier: 1.1
+    NegativeEventMultiplier: 1.5
